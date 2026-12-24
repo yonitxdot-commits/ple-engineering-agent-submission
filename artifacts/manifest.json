@@ -1,7 +1,7 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-23T19:10:22Z",
+  "created": "2026-12-24T04:38:52Z",
   "harness": {
     "name": "my-harness",
     "model_api": "anthropic/claude-opus-5-5",
@@ -12,16 +12,30 @@
   },
   "tasks": {
     "fill-compaction-acceptance": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "run": "direct-compaction-20261207T211734Z",
       "trial": "fill-compaction-acceptance__UM3Dsku",
       "ended": "ok",
       "reward": 1.0,
       "tree": null,
-      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
         "filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx": "1947975750033076ceebbfe4c0b80579aec87bb1"
       },
       "final_message": "5e95e5e2b023700d2d177b83e0f08daf373eb6ae",
+      "deleted": [],
+      "skipped": []
+    },
+    "wind-diaphragm-shear": {
+      "run": "direct-wind-20261207T215440Z",
+      "trial": "wind-diaphragm-shear__2pu9toB",
+      "ended": "ok",
+      "reward": 0.355556,
+      "tree": null,
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "3bda3b0560ef3e2a28d3cb1b4ca532975c44ae0d"
+      },
+      "final_message": "c5911cd7055959842e5798587b3206cc0623b30c",
       "deleted": [],
       "skipped": []
     }
